@@ -1,0 +1,8 @@
+# أنشئ requirements.txt
+pip freeze > requirements.txt
+
+# أو أنشئه يدويًا إذا مش عايز مكتبات النظام
+echo "opencv-python" > requirements.txt
+echo "ultralytics" >> requirements.txt
+echo "streamlit" >> requirements.txt
+# أضف المكتبات اللي تستخدمها
